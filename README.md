@@ -59,7 +59,7 @@ while the Python code actually executes them:
 | `get_current_time` | Resolve relative dates ("tomorrow", "Thursday"). |
 | `list_event_types` | Discover bookable meeting types (id, slug, duration). |
 | `find_available_slots` | Check real free times for an event type in a date range. |
-| `get_calendar_events` | True "what's on my calendar" view: connected-calendar (Google/Outlook) busy times + cal.com bookings. |
+| `get_calendar_events` | Calendar view: cal.com bookings with titles + connected-calendar busy blocks. |
 | `list_bookings` | List cal.com bookings (with uids) for cancel/reschedule. |
 | `create_booking` | Book a new event. |
 | `cancel_booking` | Cancel a booking by uid. |
@@ -104,10 +104,9 @@ streamlit run app.py
 
 Opens a chat in your browser. On first run, fill in the **"Your details"** panel
 in the sidebar (name, email, timezone) — these are remembered for the session and
-used to label the chat and as the default attendee for your own bookings. Each
-turn shows an expandable "🔧 tool" panel so you can see exactly which cal.com
-calls were made. The sidebar also has one-click example prompts and a **Reset
-conversation** button.
+used to label the chat and as the default attendee for your own bookings. The
+sidebar includes example prompts, a **Show tool activity** debug toggle, and a
+**Reset conversation** button.
 
 ## Example conversation
 
