@@ -14,8 +14,7 @@ lists, reschedules, or cancels events through the cal.com v2 REST API.
 > Talks to the live cal.com v2 API. All flows — auth, event-type discovery,
 > availability (slots), connected-calendar busy times, and book/list/reschedule/
 > cancel — have been exercised end-to-end against a real account.
-> Default LLM: OpenAI `gpt-5.4` (swappable via env). A capable model matters —
-> weaker ones (e.g. `gpt-4o-mini`) misread multi-step booking requests.
+> Default LLM: OpenAI `gpt-5.4` (swappable via env).
 
 ## How it works
 
